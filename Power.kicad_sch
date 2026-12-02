@@ -2371,7 +2371,7 @@
 		(uuid "286faeb7-0347-4d73-a6ae-616b83090d31")
 	)
 	(junction
-		(at 201.93 128.27)
+		(at 201.93 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fc86a72-f7e6-4be1-b58c-1fed9d1d9ca1")
@@ -2932,7 +2932,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 128.27) (xy 180.34 128.27)
+			(xy 170.18 128.27) (xy 180.34 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2972,7 +2972,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 138.43) (xy 204.47 138.43)
+			(xy 189.23 138.43) (xy 204.47 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3572,7 +3572,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 128.27) (xy 201.93 128.27)
+			(xy 180.34 116.84) (xy 201.93 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3629,6 +3629,16 @@
 			(type default)
 		)
 		(uuid "8b5053db-1b93-4e43-b978-e46f4e95aa30")
+	)
+	(wire
+		(pts
+			(xy 180.34 116.84) (xy 180.34 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c13eab6-f316-463b-a119-5d306bc7cbe9")
 	)
 	(wire
 		(pts
@@ -4611,7 +4621,7 @@
 		(uuid "1ccd06ce-24b2-4307-820b-2a96c6dd410a")
 	)
 	(label "3V3"
-		(at 179.07 128.27 0)
+		(at 170.18 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4671,7 +4681,7 @@
 		(uuid "4aaf8d9c-304e-4509-9f5f-e89a5cf540c8")
 	)
 	(label "VSYS"
-		(at 179.07 138.43 180)
+		(at 189.23 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
