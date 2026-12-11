@@ -2104,7 +2104,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 183.1848 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2186,7 +2186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 193.802 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -2633,7 +2633,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 139.7 68.8848 0)
 			(hide yes)
 			(show_name no)

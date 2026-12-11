@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "2026-11-30_02-02-10") (type "KiCad") (uri "${KIPRJMOD}/libraries/2026-11-30_02-02-10.kicad_sym") (options "") (descr ""))
 	(lib (name "FlightComputer") (type "KiCad") (uri "${KIPRJMOD}/libraries/FlightComputer.kicad_sym") (options "") (descr ""))
+	(lib (name "SWT0115-020025SSA_REVA") (type "KiCad") (uri "${KIPRJMOD}/libraries/SWT0115-020025SSA_REVA.kicad_sym") (options "") (descr ""))
 )

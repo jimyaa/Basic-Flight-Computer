@@ -2,5 +2,5 @@
 	(version 7)
 	(lib (name "FlightComputer.pretty") (type "KiCad") (uri "${KIPRJMOD}/libraries/FlightComputer.pretty") (options "") (descr ""))
 	(lib (name "footprints.pretty") (type "KiCad") (uri "${KIPRJMOD}/libraries/footprints.pretty") (options "") (descr ""))
-	(lib (name "libraries") (type "KiCad") (uri "${KIPRJMOD}/libraries") (options "") (descr ""))
+	(lib (name "Inductor_SMD_Wurth.pretty") (type "KiCad") (uri "${KIPRJMOD}/libraries/Inductor_SMD_Wurth.pretty") (options "") (descr ""))
 )
