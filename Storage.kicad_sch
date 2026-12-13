@@ -1436,7 +1436,7 @@
 			)
 		)
 	)
-	(global_label "SPI2_SCK"
+	(global_label "SPI3_SCK"
 		(shape input)
 		(at 105.41 90.17 180)
 		(fields_autoplaced yes)
