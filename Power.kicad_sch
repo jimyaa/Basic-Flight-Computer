@@ -7090,7 +7090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "2.49k"
 			(at 52.07 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
